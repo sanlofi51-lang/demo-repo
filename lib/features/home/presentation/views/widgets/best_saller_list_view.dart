@@ -26,7 +26,7 @@ class BestSellerListView extends StatelessWidget {
         } else if (state is FetchNewestBooksLoading) {
           return Center(child: CircularProgressIndicator());
         } else {
-          return Center(child: Text('data'));
+          return Text('data');
         }
       },
     );
