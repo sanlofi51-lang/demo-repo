@@ -40,7 +40,7 @@ class _SplashViewBodyState extends State<SplashViewBody>
             children: [
               SvgPicture.asset(AssetsData.logo, width: 80, height: 80),
               const SizedBox(height: 10),
-              const Text("Read Free Books", textAlign: TextAlign.center),
+              const Text("Read payment Books", textAlign: TextAlign.center),
             ],
           ),
         );
