@@ -60,7 +60,7 @@ class _SplashViewBodyState extends State<SplashViewBody>
   void navigatorToHomeScreen() {
     Future.delayed(const Duration(seconds: 3), () {
       if (!mounted) return;
-      GoRouter.of(context).push('/home');
+      GoRouter.of(context).push('/false');
     });
   }
 }
